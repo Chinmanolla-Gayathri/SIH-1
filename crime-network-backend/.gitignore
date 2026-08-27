@@ -1,0 +1,13 @@
+# Virtual environment & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore raw uncompressed JSON, keep .gz and .json maps
+data/*.json
+!data/alias_to_canonical.json
+!data/*.json.gz
+
+# Ensure model weights are tracked
+!models/gnn_link_predictor.pt
